@@ -1,5 +1,5 @@
 # We love web presentatie: toegankelijkheid met Ischa Gast
-_ Ischa Gast, een frontend developer bij Schiphol, deelde zijn inzichten tijdens een we love web presentatie over toegankelijkheid op het web. Hier is een samenvatting van zijn presetnatie._
+_Ischa Gast, een frontend developer bij Schiphol, deelde zijn inzichten tijdens een we love web presentatie over toegankelijkheid op het web. Hier is een samenvatting van zijn presetnatie._
 
 ***
 
