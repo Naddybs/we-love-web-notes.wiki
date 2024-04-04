@@ -22,3 +22,12 @@ Aan de andere kant heb je "The Stream". Dit omvat de constante stroom van inform
 
 Wij zouden hierom meer verantwoordelijkheid en zeggenschap moeten nemen in de controle die je hebt over de dingen die je consumeert en waar je je tijd aan besteed. Zo behoudt je enigszins toch de controle en word je niet meegrtokken met de zogenaamd stroom van de digitale wereld.
 
+### Het indieweb
+Het Indieweb is een beweging die zich inzet voor het terugwinnen van controle en vrijheid over onze online identiteit en inhoud. Het draait om het idee dat mensen hun eigen websites bezitten en beheren, in plaats van afhankelijk te zijn van grote sociale mediaplatforms. Het Indieweb moedigt mensen aan om zelfstandig te publiceren, te communiceren en te delen op het web, met behoud van controle over hun gegevens en inhoud. 
+
+
+
+
+
+
+
