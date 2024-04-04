@@ -25,7 +25,7 @@ Wij zouden hierom meer verantwoordelijkheid en zeggenschap moeten nemen in de co
 ### Het indieweb
 Het Indieweb is een beweging die zich inzet voor het terugwinnen van controle en vrijheid over onze online identiteit en inhoud. Het draait om het idee dat mensen hun eigen websites bezitten en beheren, in plaats van afhankelijk te zijn van grote sociale mediaplatforms. Het Indieweb moedigt mensen aan om zelfstandig te publiceren, te communiceren en te delen op het web, met behoud van controle over hun gegevens en inhoud. 
 
-
+Ik vind het Indieweb een interessant onderwerp omdat ik opgegroeid ben in een tijd waarin sociale media een grote rol spelen en ik persoonlijk de effecten en invloeden daarvan ervaar. Het idee om meer controle te hebben over mijn online identiteit en inhoud spreekt me aan, omdat het me de mogelijkheid biedt om zelf te bepalen wat ik deel en hoe ik mijn online omgeving vormgeef.
 
 
 
