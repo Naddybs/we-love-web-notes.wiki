@@ -60,8 +60,8 @@ Sanne benadrukte dat studeren pas het begin is. Je leert veel meer op het werk e
 - **Baan Vinden:** "Land the Tech Job You Love" door Andy Lester.
 - **CV's:** "The Tech Resume Inside Out" door Gergely Orosz.
 - **Interview Voorbereiding:**
-  - "Grokking Algorithms" door Aditya Bhargava
-  - "De-coding the Technical Interview" door Emma Bostian.
+  1. "Grokking Algorithms" door Aditya Bhargava
+  2. "De-coding the Technical Interview" door Emma Bostian.
 
 ### LinkedIn
 LinkedIn: [Sanne Swagerman](https://www.linkedin.com/in/sanneswagerman).
