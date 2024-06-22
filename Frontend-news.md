@@ -8,6 +8,26 @@ Frontend focus en CSS weekly zijn nieuwsbrieven die wekelijks updates sturen ove
 
 ***
 
+## A modern approach to browser support
+https://clagnut.com/blog/2431
+
+Een interessant artikel dat ik las via Frontend focus is "A modern approach to browser support" van Clearleft.
+
+### Samenvatting
+
+Clearleft ontdekte tijdens acceptatietests voor een klant dat hun code ondersteund moest worden door de twee nieuwste versies van webbrowsers. Dit bracht hen ertoe om na te denken over hun eigen browsersupport beleid. Traditioneel betekende dit vaak ondersteuning voor specifieke versies van browsers zoals Internet explorer. Tegenwoordig, met updates van browsers zoals Chrome, is dat echter niet meer praktisch.
+
+Clearleft besloot om in plaats daarvan te focussen op de capaciteiten van browsers door gebruik te maken van de baseline initiatieven van Google, Microsoft, Apple en Mozilla. Deze initiatieven categoriseren browsersupport voor webstandaarden in twee hoofdcategorieën:
+
+- Newly available: Ondersteund door de nieuwste versies van alle kernbrowsers.
+- Widely available: Ondersteund door alle kernbrowsers gedurende minstens 30 maanden.
+
+Clearleft hanteert het principe van PE. Ze gebruiken nieuwe functies als PE, zolang ze browsers die de functie niet ondersteunen, niet schaden. Hun beleid benadrukt dat de inhoud en kernfunctionaliteit van websites toegankelijk moeten zijn voor iedereen, en dat het acceptabel is als websites er in verschillende browsers anders uitzien, zolang de content en functionaliteit niet worden beïnvloed.
+
+`Reflectie`
+Dit artikel was bijzonder nuttig omdat het een moderne benadering van browsersupport beschrijft die zich richt op gebruikerservaring in plaats van specifieke browserversies. Dit perspectief helptdevelopers om flexibeler te zijn en nieuwe functies sneller te implementeren zonder de toegankelijkheid te beinvloeden. Door te focussen op progressive enhancement en het gebruik van de baseline initiatieven, kunnen we ervoor zorgen dat onze websites zowel modern als breed toegankelijk blijven.
+
+***
 
 ## Inline conditionals in CSS
 
@@ -25,7 +45,7 @@ Lea Verou besprak een nieuwe toevoeging aan CSS, namelijk de inline `if()`. Deze
 
 Lea benadrukte dat de `if()` functie vooral nuttig zal zijn voor het instellen van hogere niveau custom properties die meerdere waarden beïnvloeden. Dit kan de consistentie en het beheer van stijlen in grote projecten verbeteren.
 
-#### Reflectie
+`Reflectie`
 
 Dit artikel vond ik bijzonder interessant omdat het laat zien hoe CSS zich blijft ontwikkelen om complexere en dynamische stijlen mogelijk te maken zonder afhankelijk te zijn van JavaScript. 
 
