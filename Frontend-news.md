@@ -30,6 +30,7 @@ Dit artikel was bijzonder nuttig omdat het een moderne benadering van browsersup
 ***
 
 ## Inline conditionals in CSS
+https://lea.verou.me/blog/2024/css-conditionals/
 
 Een interessant artikel dat ik las via frontend focus is "Inline conditionals in CSS?" door Lea Verou.
 
